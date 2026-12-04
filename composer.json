@@ -1,6 +1,6 @@
 {
     "name": "fastchen/flarum-link-attribute",
-    "description": "Link attribute extension for Flarum",
+    "description": "Link attribute extension for Flarum 1.x and 2.x",
     "keywords": [
         "flarum"
     ],
@@ -11,13 +11,12 @@
     },
     "support": {
         "issues": "https://github.com/fastchen/issues",
-        "source": "https://github.com/fastchen/",
-        "forum": "https://discuss.flarum.org/d/1"
+        "source": "https://github.com/FastChen/flarum-ext-link-attribute"
     },
     "authors": [
         {
             "name": "FastChen",
-            "email": "me@fastchen.com"
+            "email": "fastchen@nullcraft.org"
         }
     ],
     "homepage": "https://nullcraft.org/",
